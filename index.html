@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کارت‌پستال کریسمس 🎄</title>
+<meta name="description" content="یک کارت‌پستال کریسمس برای تبریک به عزیزانتان">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- برف -->
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<!-- ریسه‌ی چراغ‌های بالای صفحه -->
+<img  class="top-lights" aria-hidden="true">
+
+<!-- دانه‌های برف تزئینی -->
+<div class="snowflakes-layer" aria-hidden="true">
+  <img src="snowflakes.gif" alt="" class="flakes flakes-a">
+  <img src="snowflakes.gif" alt="" class="flakes flakes-b">
+</div>
+
+<header class="hero-band">
+  <div class="hero-head">
+    <img src="" alt="" class="garland" aria-hidden="true">
+    <p class="eyebrow">✨ یک هدیه‌ی کوچک برای تو ✨</p>
+    <h1 class="hero-title">کارت‌پستال کریسمس</h1>
+  </div>
+</header>
+
+<main>
+
+  <!-- کارت پستال -->
+  <section class="postcard-scene" aria-label="کارت تبریک کریسمس">
+    <div class="postcard" id="postcard" tabindex="0" role="button" aria-label="برای باز کردن کارت کلیک کنید" aria-pressed="false">
+      <div class="postcard-inner">
+
+        <!-- روی کارت (پشت جلد) -->
+        <div class="face front">
+          <div class="front-pattern"></div>
+          <div class="front-content">
+            <img src="logo.webp" alt="Merry Christmas" class="front-logo">
+            <p class="front-to">برای: <span class="to-name"> کسی که دوسش دارم </span></p>
+            <div class="seal" aria-hidden="true">
+              <span>🎄</span>
+            </div>
+            <p class="front-hint">روی کارت بزن تا بازش کنی</p>
+          </div>
+          <div class="front-border"></div>
+        </div>
+
+        <!-- داخل کارت -->
+        <div class="face back">
+          <div class="back-paper">
+            <div class="back-top">
+              <img src="logo.webp" alt="Merry Christmas" class="back-logo">
+            </div>
+         <p class="greeting-line" id="greeting">کریسمس مبارک!</p>
+
+            <p class="message" id="message">
+              امیدوارم این روزهای سرد، پر از گرمای لبخندت باشه.
+              آرزو می‌کنم سال جدید پر از آرامش، سلامتی، عشق و لحظه‌های قشنگ کنارت باشه.
+              هرجا هستی، شاد و خوش‌قلب بمون 🌟
+            </p>
+
+            <div class="wishes" role="list">
+              <div class="wish" role="listitem"><span class="wish-ic">🎁</span><span>شادی بی‌پایان</span></div>
+              <div class="wish" role="listitem"><span class="wish-ic">❄️</span><span>آرامش و سلامتی</span></div>
+              <div class="wish" role="listitem"><span class="wish-ic">⭐</span><span>روزهای روشن</span></div>
+            </div>
+
+            <div class="sign">
+              <span class="sign-text">با کلی عشق و احترام</span>
+              <span class="sign-heart">❤️</span>
+            </div>
+
+            <img src="tree.gif" alt="" class="back-tree" aria-hidden="true">
+            <img src="sparkle.gif" alt="" class="back-sparkle" aria-hidden="true">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <p class="flip-hint" id="flipHint">برای دیدن پیام تبریک، روی کارت کلیک کن 💌</p>
+
+  <!-- بخش پایینی -->
+  <section class="bottom-section">
+    <img src="light-tree.gif" alt="" class="light-tree" aria-hidden="true">
+    <div class="bottom-text">
+      <h2>هر روزت کریسمس باشد</h2>
+      <p>
+        درخت کریسمس را برایت تزئین کرده‌ام؛
+        با ستاره‌هایی از امید و ریسه‌هایی از خنده.
+        امیدوارم نور این چراغ‌ها همیشه روشنِ خانه‌ی دلت باشد.
+      </p>
+      <button class="again-btn" id="againBtn" type="button">🔁 دوباره کارت را ببین</button>
+    </div>
+  </section>
+
+  <footer class="creator-footer">
+
+    <div class="footer-decoration">✦ 🎄 ✦</div>
+
+    <h3>ساخته شده با ❤️</h3>
+
+    <p class="creator-name">
+        طراحی و توسعه توسط: <strong>Fatemeh Bahrami</strong>
+    </p>
+
+    <div class="footer-contact">
+
+        <a href="mailto:mahsabahrami51@gmail.com" class="contact-item">
+            <span><img src="mail inbox app.svg" class=""></span>
+           
+        </a>
+
+        <a href="https://t.me/fatemebahramii"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-item">
+            <span><img src="telegram.svg"></span>
+           
+        </a>
+
+    </div>
+
+    <div class="footer-line"></div>
+
+    <p class="copyright">
+        © 2026 All Rights Reserved
+    </p>
+
+    <p class="footer-message">
+        با آرزوی روزهایی پر از عشق و شادی ✨
+    </p>
+
+</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
